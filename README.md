@@ -1,25 +1,24 @@
 # P5S 简体中文汉化 Mod
 
-最新版本 [v1.1.0 下载](https://github.com/TrinaZac/Persona-5-Strikers-Simplified-Chinese-Localization/releases/tag/v1.1.0)
+[下载 v1.2.0 汉化包（ZIP，29.26 MiB）](https://github.com/TrinaZac/Persona-5-Strikers-Simplified-Chinese-Localization/raw/a7e6e8c9fcad2a27d12947c4d1d2afb052760785/P5S%20Simplified%20Chinese.zip)
 
 本 Mod 基于 Steam PC 版（Build ID 20427252）开发。
 
-## v1.1.0 更新内容
+## v1.2.0 更新内容
 
-- 修复起名时部分简体汉字显示为问号或星号的问题。
-- 扩充字库，完善简体汉字输入与显示。
-- 修正部分战斗界面文字及残留边缘。
-- 优化安装检查。
+- 安装包体积缩小约 50%，保留简体中文起名、完整字库和战斗界面汉化。
+- 缩小游戏文件的校验范围，其他 Mod 对无关区域的改动不再影响安装。
+- 字库追加到现有资源文件末尾，卸载时保留其他 Mod 的数据和共用的加载器。
 
 ## 安装与更新
 
-**安装 v1.1.0 前，请先卸载之前的汉化版本，或将游戏文件完整恢复为 Steam 原版，并移除旧版 Mod 残留文件。**
+**从旧版升级时，请先用旧版的 `Uninstall.cmd` 卸载汉化，或通过 Steam 恢复原版游戏文件。**
 
-今后的版本更新也采用相同方式，请先卸载旧版或恢复原版，再安装新版。
+1. 退出游戏，在 Steam 游戏属性中将语言设为**繁体中文**，等待下载完成。
+2. 下载并完整解压汉化包，将 `Install.cmd`、`Uninstall.cmd` 和 `P5S-Simplified-Chinese.p5sc` 放在同一目录。
+3. 双击 `Install.cmd`，核对游戏目录后输入 `Y` 确认安装。
 
-1. 在 Steam 中将游戏语言设为繁体中文，等待语言文件下载完成。
-2. 下载并完整解压新版压缩包。
-3. 运行 `Install.cmd` 安装。需要卸载时运行 `Uninstall.cmd`。
+安装后请保留游戏目录中的 `.p5s-simplified-chinese` 文件夹，卸载时需要其中的还原数据。需要修复时，重新运行 `Install.cmd`。需要卸载时，运行 `Uninstall.cmd`。
 
 ## 特别鸣谢
 

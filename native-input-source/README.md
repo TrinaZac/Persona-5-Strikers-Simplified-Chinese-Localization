@@ -1,6 +1,6 @@
 # P5S Unicode Input 1.1.0
 
-Windows x64 输入组件源码，对应发布包 Core/components/P5SUnicodeInput.asi。
+汉化包 v1.2.0 沿用 v1.1.0 的 Windows x64 中文起名组件。组件位于 ZIP 中的 `P5S-Simplified-Chinese.p5sc` 数据容器内，路径为 `input/P5SUnicodeInput.asi`。安装后位于游戏根目录。
 
 编译依赖 MinHook v1.3.4 和 Windows SDK。将 P5SUnicodeInput.c 与 MinHook 的 buffer.c、hook.c、trampoline.c、hde/hde64.c 静态链接成 DLL，输出文件名为 P5SUnicodeInput.asi。
 

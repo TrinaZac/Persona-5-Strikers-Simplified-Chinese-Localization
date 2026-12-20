@@ -1,0 +1,29 @@
+@echo off
+setlocal EnableExtensions DisableDelayedExpansion
+set "P5S_SELF=%~f0"
+set "P5S_GAME="
+set "P5S_YES="
+set "P5S_ACTION=@@ACTION@@"
+:args
+if "%~1"=="" goto run
+if /i "%~1"=="--game" (
+  if "%~2"=="" goto usage
+  set "P5S_GAME=%~f2"
+  shift
+  shift
+  goto args
+)
+if /i "%~1"=="--yes" (set "P5S_YES=1") else if /i "%~1"=="--check" (set "P5S_ACTION=Check") else if /i "%~1"=="--recover" (set "P5S_ACTION=Recover") else if /i "%~1"=="--repair" (set "P5S_ACTION=Install") else if /i "%~1"=="--credits" (set "P5S_ACTION=Credits") else if /i "%~1"=="--help" (goto usage) else goto usage
+shift
+goto args
+:usage
+echo Usage: %~nx0 [--game "P5S folder"] [--yes] [--check] [--recover] [--repair] [--credits]
+if /i "%~1"=="--help" exit /b 0
+exit /b 2
+:run
+"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoLogo -NoProfile -Sta -Command "$s=[IO.File]::ReadAllText($env:P5S_SELF,[Text.Encoding]::UTF8); . ([scriptblock]::Create($s.Substring($s.LastIndexOf(':P5S_SCRIPT')+11)))"
+set "P5S_RESULT=%ERRORLEVEL%"
+if not "%P5S_PATCH_NO_PAUSE%"=="1" if not "%P5S_YES%"=="1" pause
+exit /b %P5S_RESULT%
+:P5S_SCRIPT
+@@RUNTIME@@
